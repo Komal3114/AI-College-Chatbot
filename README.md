@@ -23,8 +23,6 @@ This chatbot can:
 ---
 ## 🔄 Flowchart / Working
 
-## 🔄 Flowchart / Working
-
 ![AI College Chatbot Flowchart](https://github.com/Komal3114/AI-College-Chatbot/blob/main/assets/flowchart.png?raw=true)
 
 This flowchart explains how the AI College Chatbot processes a user query.
