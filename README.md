@@ -23,8 +23,9 @@ This chatbot can:
 ---
 ## 🔄 Flowchart / Working
 
-![AI College Chatbot Flowchart](https://github.com/
-Komal3114/AI-College-Chatbot/blob/main/assets/flowchart.png?raw=true)
+## 🔄 Flowchart / Working
+
+![AI College Chatbot Flowchart](https://github.com/Komal3114/AI-College-Chatbot/blob/main/assets/flowchart.png?raw=true)
 
 This flowchart explains how the AI College Chatbot processes a user query.
 
@@ -50,10 +51,9 @@ This flowchart explains how the AI College Chatbot processes a user query.
 
 ## 🖥️ Demo
 
-![Chatbot Demo](https://github.com/
-Komal3114/AI-College-Chatbot/blob/main/assets/toolagent_output.png?raw=true)
-![Chatbot Demo](https://github.com/
-Komal3114/AI-College-Chatbot/blob/main/assets/output%202.png?raw=true)
+![Chatbot Demo](https://github.com/Komal3114/AI-College-Chatbot/blob/main/assets/toolagent_output.png?raw=true)
+
+![Chatbot Demo](https://github.com/Komal3114/AI-College-Chatbot/blob/main/assets/output%202.png?raw=true)
 
 ---
 
